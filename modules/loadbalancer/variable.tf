@@ -1,0 +1,3 @@
+variable "internal_lb" {
+
+}
